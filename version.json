@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "tw.navlynx.pieshare",
-  "versionName": "1.0.0",
-  "versionCode": 5,
-  "sizeBytes": 533319,
-  "sha256": "ab80254c8d527b123969716381a152b2dc49f142ce24df0797169924b7fe1b7f",
-  "apkUrl": "https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/PieShare-5.apk",
+  "versionName": "1.1.0",
+  "versionCode": 6,
+  "sizeBytes": 545607,
+  "sha256": "bdfaf2d2486501261f4d7c131cb0a9bc6c8893146d8535c2750a32aed7dbf217",
+  "apkUrl": "https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/PieShare-6.apk",
   "notes": {
-    "zh-TW": "手機和車機傳完都會顯示檔名與大小，照片和影片可看縮圖。多個檔案可以滑動查看。車機接收紀錄可開啟支援的檔案，設定裡也可以關閉縮圖。",
-    "zh-CN": "手机和车机传完都会显示文件名和大小，照片和视频可看缩略图。多个文件可以滑动查看。车机接收记录可打开支持的文件，设置里也可以关闭缩略图。",
-    "en": "See names, sizes and media thumbnails on both screens after a transfer. Swipe through a batch, open supported files from History, or turn off thumbnails in Settings."
+    "zh-TW": "手機可傳地點、網址和文字。車機收到後，點一下就能導航、開啟連結或複製文字。照片可設為 Android 系統桌布。短暫斷線會自動嘗試重連，完成提示音可在設定中關閉。",
+    "zh-CN": "手机可发送地点、网址和文字。车机收到后，轻点即可导航、打开链接或复制文字。照片可设为 Android 系统壁纸。短暂断线后会自动尝试重连，完成提示音可在设置中关闭。",
+    "en": "Send places, links and text from your phone. Tap on the car display to navigate, open a link or copy text. Set a photo as your Android wallpaper. PieShare retries brief disconnections. You can turn off the completion sound in Settings."
   }
 }
