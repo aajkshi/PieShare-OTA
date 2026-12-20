@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "packageName": "tw.navlynx.pieshare",
+  "versionName": "1.0.0-beta4",
+  "versionCode": 4,
+  "sizeBytes": 521031,
+  "sha256": "175735eac06f2282c9b29fe23abe3ec2955ed6856f99873d3532bdda5092f3d8",
+  "apkUrl": "https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/PieShare-4.apk",
+  "notes": {
+    "zh-TW": "在「設定 → 版本與更新」查看版本、檢查更新。可自行開啟每天檢查，下載與安裝都由你決定。",
+    "zh-CN": "在“设置 → 版本与更新”查看版本、检查更新。可以开启每天检查，下载与安装由你决定。",
+    "en": "Open Settings → Version & updates to check for updates. Daily checks are optional. You decide when to download and install."
+  }
+}
