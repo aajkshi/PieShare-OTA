@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "tw.navlynx.pieshare.car",
-  "versionName": "1.3.0",
-  "versionCode": 8,
-  "sizeBytes": 615358,
-  "sha256": "66c436af925c3d9649d437ec6f35afdf24279f4fed5d78509a6793c43a9acd1d",
-  "apkUrl": "https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-8.apk",
+  "versionName": "1.3.1",
+  "versionCode": 9,
+  "sizeBytes": 623549,
+  "sha256": "ecb8b51e7b1adffb01e58d46c1271cf0adb3e95820852480a4bc0f37f7ebbeb9",
+  "apkUrl": "https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-9.apk",
   "notes": {
-    "zh-TW": "新增畫面截圖與螢幕錄影，支援浮動控制列、自動隱藏、暫停與繼續。可選擇錄製媒體、麥克風或兩者混音。配對手機後可選擇完成時自動下載。新增儲存空間檢查與觸控提示，跨 App 顯示觸控需另開系統設定。請停車後操作。",
-    "zh-CN": "新增屏幕截图和录像，支持悬浮控制条、自动隐藏、暂停与继续。可选择录制媒体、麦克风或混音。配对手机后可选择录制完成时自动下载。新增存储空间检查和触摸提示，跨应用显示触摸需另开系统设置。请停车后操作。",
-    "en": "Take screenshots or record with floating controls, auto-hide, pause and resume. Choose media audio, microphone or both. Enable automatic downloads to your paired phone for one capture. Includes storage checks and touch indicators. To show taps outside PieShare, enable Show taps in Android settings. Park before use."
+    "zh-TW": "開啟 PieShare 後自動選擇網路，直接掃碼就能配對。需要切換時請到「設定 → 網路設定」。截圖或錄影時會自動申請需要的權限，也能在「螢幕擷取 → 權限設定」手動開啟錄音、浮動控制列和通知。",
+    "zh-CN": "打开 PieShare 后自动选择网络，直接扫码即可配对。需要切换时请到“设置 → 网络设置”。截图或录像时会自动申请所需权限，也能在“屏幕截取 → 权限设置”手动开启录音、悬浮控制条和通知。",
+    "en": "PieShare now picks a network automatically. Scan the QR code to pair, or switch in Settings → Network settings. Capture requests permissions as needed. Review audio, floating controls and notifications in Screen capture → Permissions."
   }
 }
