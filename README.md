@@ -1,15 +1,17 @@
 # PieShare 智慧快傳
 
-[下載 PieShare 1.3.1 車機版](https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-9.apk)　·　Android 10 以上　·　[版本資訊](./stable/version.json)
+[下載 PieShare 1.3.2 車機版](https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-10.apk)　·　Android 10 以上　·　[版本資訊](./stable/version.json)
 
-## 更新至 1.3.1
+## 更新至 1.3.2
 
-已安裝 1.3.0 的車機，請在「設定 → 版本與更新 → 檢查更新」下載安裝。請先暫停使用車機，結束錄影與傳輸。無須移除舊版。
+已安裝 1.3.0 或 1.3.1 的車機，請在「設定 → 版本與更新 → 檢查更新」下載安裝。請先暫停使用車機，結束錄影與傳輸。無須移除舊版。
 
+- 進入「螢幕擷取」，打開左側「快捷浮球」，並允許顯示在其他應用程式上層。切到其他 App 後，點藍色相機即可選擇截圖或錄影。拖曳相機可換邊，點「關閉」可收起浮球。
+- 每次擷取都要確認，錄影可選收音方式。從浮球開始擷取會存到「我的擷取」，需要時再傳到手機。結束 PieShare 或重開機後，請重新開啟浮球。
 - 開啟 PieShare 會自動選擇已連線的網路。掃碼連不上時，可到「設定 → 網路設定」手動切換。
 - 開始截圖或錄影時，PieShare 會依需要申請權限。若系統沒有跳出提示，請到「螢幕擷取 → 權限設定」檢查錄音、浮動控制列和通知。螢幕擷取每次都要確認。
 
-## 首次安裝 1.3.1
+## 首次安裝 1.3.2
 
 **使用 1.2.0 或更早版本，請先手動安裝一次。** 新版名稱是「PieShare 快傳」，可與舊版「PieShare」並存。舊版的「檢查更新」不會提供這次安裝。請保留舊版以便查閱原有的傳輸紀錄，設定和配對需要在新版重新操作。
 
@@ -26,7 +28,7 @@ PieShare 可獨立安裝，手機只要有瀏覽器就能使用。停車後，�
 1. 停好車，從 PieShare 首頁進入「螢幕擷取」。截圖可選 PNG 或 JPG，錄影可選 MP4 或 WebM。可用格式依車機而定。
 2. 錄影預設不收音，也可選媒體、麥克風或兩者一起錄。請先告知乘客，避免錄到私人對話。部分 App 可能限制擷取或收音。
 3. 點「開始錄影」並同意 Android 的擷取範圍。要錄製多個 App 時，請選整個螢幕，趁倒數切到要錄的畫面。請注意畫面上的通知或個人資料。
-4. 「更多設定」可調整浮動控制列、自動隱藏和觸控提示。允許顯示在其他 App 上層後，可拖曳計時器移動控制列。閒置 4 秒會收成小圓點，點一下展開。也可以回到 PieShare 或從通知暫停、繼續和停止。跨 App 觸控提示要在系統開發人員選項另開「顯示輕觸操作」，用完請關閉。
+4. 「更多設定」可調整浮動控制列、自動隱藏和觸控提示。允許顯示在其他 App 上層後，可拖曳計時器移動控制列。閒置 8 秒會收成計時器，點一下展開。也可以回到 PieShare 或從通知暫停、繼續和停止。跨 App 觸控提示要在系統開發人員選項另開「顯示輕觸操作」，用完請關閉。
 5. 在「我的擷取」查看檔案。空間不足會提前停止並嘗試存檔，請確認影片可以播放。
 
 ## 錄完直接傳到手機
@@ -52,15 +54,18 @@ PieShare 可獨立安裝，手機只要有瀏覽器就能使用。停車後，�
 
 ## 版本與下載
 
-- 新版 [1.3.1](https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-9.apk) · [新版更新資訊](./stable/version.json)
-- 前版 [1.3.0](https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-8.apk)
+- 新版 [1.3.2](https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-10.apk) · [新版更新資訊](./stable/version.json)
+- 前版 [1.3.1](https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-9.apk)
+- [1.3.0](https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-8.apk)
 - 舊版 [1.2.0](https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/PieShare-7.apk) · [舊版更新資訊](./version.json)
 
 ## PieShare for Android
 
-[Download 1.3.1](https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-9.apk) for Android 10 or newer. Park before use. Connect the car to your phone’s hotspot or join the same trusted Wi-Fi. Scan the QR code with your phone, compare both codes and allow the connection on the car display.
+[Download 1.3.2](https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-10.apk) for Android 10 or newer. Park before use. Connect the car to your phone’s hotspot or join the same trusted Wi-Fi. Scan the QR code with your phone, compare both codes and allow the connection on the car display.
 
-From 1.3.0, use **Settings → Version & updates → Check for updates**. PieShare selects a network automatically. If pairing fails, choose **Settings → Network settings**. Capture requests permissions as needed. Review them in **Screen capture → Permissions** and confirm each capture when prompted.
+From 1.3.0 or 1.3.1, use **Settings → Version & updates → Check for updates**. PieShare selects a network automatically. If pairing fails, choose **Settings → Network settings**. Capture requests permissions as needed. Review them in **Screen capture → Permissions** and confirm each capture when prompted.
+
+Turn on **Screen capture → Shortcut** and allow display over other apps. Drag the camera to either edge and tap it to capture or record. Shortcut captures stay in **My captures** until you choose to share. Turn the shortcut back on after exiting PieShare or restarting.
 
 Open **Screen capture** to take screenshots or record. Choose audio and a supported format. You can pause, resume, and stop from PieShare, the floating controls, or the notification. Some apps restrict recording. Pair your phone and enable **Share when done** for one capture. Keep the phone page visible for automatic download or tap **Download** if prompted. Review the result in **My captures**.
 
@@ -70,4 +75,4 @@ Send a place, a link or text from your phone. Tap on the car display to navigate
 
 Keep the page open. If the car reconnects at the same IP address within 90 seconds, PieShare will try to resume uploads and individual downloads of up to 32 MiB. The browser manages larger downloads and ZIP files. Transfers use unencrypted HTTP. Use a trusted private network and exit when finished.
 
-**Coming from 1.2.0 or earlier?** Install 1.3.1 manually once. Open **PieShare Transfer**, then scan its QR code to pair again. Both apps can stay installed. Previous settings and history remain in the old app. For future updates, use **Settings → Version & updates → Check for updates** in PieShare Transfer.
+**Coming from 1.2.0 or earlier?** Install 1.3.2 manually once. Open **PieShare Transfer**, then scan its QR code to pair again. Both apps can stay installed. Previous settings and history remain in the old app. For future updates, use **Settings → Version & updates → Check for updates** in PieShare Transfer.

@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "tw.navlynx.pieshare.car",
-  "versionName": "1.3.1",
-  "versionCode": 9,
-  "sizeBytes": 623549,
-  "sha256": "ecb8b51e7b1adffb01e58d46c1271cf0adb3e95820852480a4bc0f37f7ebbeb9",
-  "apkUrl": "https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-9.apk",
+  "versionName": "1.3.2",
+  "versionCode": 10,
+  "sizeBytes": 631739,
+  "sha256": "a5ce2c65e577ad55739bb3e964ec7e7a1af363420be9d60cb53bd851416741e3",
+  "apkUrl": "https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-10.apk",
   "notes": {
-    "zh-TW": "開啟 PieShare 後自動選擇網路，直接掃碼就能配對。需要切換時請到「設定 → 網路設定」。截圖或錄影時會自動申請需要的權限，也能在「螢幕擷取 → 權限設定」手動開啟錄音、浮動控制列和通知。",
-    "zh-CN": "打开 PieShare 后自动选择网络，直接扫码即可配对。需要切换时请到“设置 → 网络设置”。截图或录像时会自动申请所需权限，也能在“屏幕截取 → 权限设置”手动开启录音、悬浮控制条和通知。",
-    "en": "PieShare now picks a network automatically. Scan the QR code to pair, or switch in Settings → Network settings. Capture requests permissions as needed. Review audio, floating controls and notifications in Screen capture → Permissions."
+    "zh-TW": "在「螢幕擷取」開啟「快捷浮球」，切到其他 App 後點相機圖示，就能截圖或錄影。錄影控制列收合後會保留計時器，回 PieShare 可重新顯示或重設位置。",
+    "zh-CN": "在“屏幕截取”开启“快捷悬浮球”，切到其他应用后点相机图标，即可截图或录像。录像控制条收起后保留计时器，返回 PieShare 可重新显示或重置位置。",
+    "en": "Turn on Shortcut in Screen capture. Tap the floating camera in another app to capture or record. The recording timer stays visible when collapsed. Restore or reposition controls in PieShare."
   }
 }
