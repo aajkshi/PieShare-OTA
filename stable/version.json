@@ -1,14 +1,14 @@
 {
   "schema": 1,
   "packageName": "tw.navlynx.pieshare.car",
-  "versionName": "1.3.2",
-  "versionCode": 10,
-  "sizeBytes": 631739,
-  "sha256": "a5ce2c65e577ad55739bb3e964ec7e7a1af363420be9d60cb53bd851416741e3",
-  "apkUrl": "https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-10.apk",
+  "versionCode": 12,
+  "versionName": "1.3.4",
+  "sha256": "1bab11e5f8e59de0e1500eca56d856ff4a005e468b4b289d561eafbda42a538f",
+  "sizeBytes": 947421,
+  "apkUrl": "https://raw.githubusercontent.com/aajkshi/PieShare-OTA/main/stable/PieShare-12.apk",
   "notes": {
-    "zh-TW": "在「螢幕擷取」開啟「快捷浮球」，切到其他 App 後點相機圖示，就能截圖或錄影。錄影控制列收合後會保留計時器，回 PieShare 可重新顯示或重設位置。",
-    "zh-CN": "在“屏幕截取”开启“快捷悬浮球”，切到其他应用后点相机图标，即可截图或录像。录像控制条收起后保留计时器，返回 PieShare 可重新显示或重置位置。",
-    "en": "Turn on Shortcut in Screen capture. Tap the floating camera in another app to capture or record. The recording timer stays visible when collapsed. Restore or reposition controls in PieShare."
+    "zh-TW": "更新改由 NAVLYNX 優先提供，連線失敗會改試 GitHub。也能從 PieUI「設定 → 插件」安裝或更新。請先完成傳輸並停止錄影。",
+    "zh-CN": "优先使用 NAVLYNX 更新服务，连接失败时再使用 GitHub。也可从 PieUI「设置 → 插件」安装或更新。更新前请完成传输并停止录屏。",
+    "en": "Get updates from NAVLYNX with GitHub as a backup. You can also install and update from PieUI Settings. Finish transfers and stop recording before updating."
   }
 }
